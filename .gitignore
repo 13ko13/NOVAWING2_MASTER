@@ -1,0 +1,9 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+# ビルド中間ファイル・ビルド出力(配布用は Release/ に置く)
+Source/x64/
+Source/NovaWing/x64/
+# DxLibが実行時に出すログ
+Log.txt
